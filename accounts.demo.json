@@ -1,0 +1,168 @@
+{
+  "_readme": [
+    "DEMO FILE - fake credentials, for previewing the tool only.",
+    "Copy this to accounts.json to see a full dry-run preview without having",
+    "any real tokens yet. It will show you exactly what would be posted,",
+    "where, in what order, with which comments and shares.",
+    "",
+    "These credentials are fake, so 'verify' and live posting will fail with",
+    "auth errors - that is expected. Replace with real values from the",
+    "tools/ scripts when you are ready to post for real."
+  ],
+  "accounts": [
+    {
+      "id": "demo_fb_page_a",
+      "platform": "facebook",
+      "label": "DEMO Page A",
+      "enabled": true,
+      "credentials": {
+        "page_id": "000000000000001",
+        "page_access_token": "DEMO"
+      },
+      "auto_comment": "Full article here: {link}\n{tags}",
+      "share_to": [
+        "demo_fb_page_b"
+      ],
+      "limits": {
+        "per_day": 10,
+        "min_interval_seconds": 0
+      },
+      "engage_with": [
+        "demo_fb_page_b"
+      ]
+    },
+    {
+      "id": "demo_fb_page_b",
+      "platform": "facebook",
+      "label": "DEMO Page B",
+      "enabled": true,
+      "credentials": {
+        "page_id": "000000000000002",
+        "page_access_token": "DEMO"
+      },
+      "auto_comment": "Read more: {link}",
+      "limits": {
+        "per_day": 10,
+        "min_interval_seconds": 0
+      }
+    },
+    {
+      "id": "demo_threads",
+      "platform": "threads",
+      "label": "DEMO Threads",
+      "enabled": true,
+      "credentials": {
+        "threads_user_id": "0000000003",
+        "access_token": "DEMO"
+      },
+      "auto_comment": "{link}",
+      "limits": {
+        "per_day": 15,
+        "min_interval_seconds": 0
+      }
+    },
+    {
+      "id": "demo_x",
+      "platform": "x",
+      "label": "DEMO X",
+      "enabled": true,
+      "credentials": {
+        "api_key": "DEMO",
+        "api_secret": "DEMO",
+        "access_token": "DEMO",
+        "access_token_secret": "DEMO"
+      },
+      "auto_comment": "Full write-up: {link}",
+      "limits": {
+        "per_day": 8,
+        "min_interval_seconds": 0
+      },
+      "engage_with": [
+        "demo_x_alt"
+      ]
+    },
+    {
+      "id": "demo_x_alt",
+      "platform": "x",
+      "label": "DEMO X (second)",
+      "enabled": true,
+      "credentials": {
+        "api_key": "DEMO",
+        "api_secret": "DEMO",
+        "access_token": "DEMO",
+        "access_token_secret": "DEMO"
+      },
+      "auto_comment": "Full write-up: {link}",
+      "limits": {
+        "per_day": 8,
+        "min_interval_seconds": 0
+      },
+      "engage_with": [
+        "demo_x"
+      ]
+    },
+    {
+      "id": "demo_tumblr",
+      "platform": "tumblr",
+      "label": "DEMO Tumblr",
+      "enabled": true,
+      "credentials": {
+        "consumer_key": "DEMO",
+        "consumer_secret": "DEMO",
+        "oauth_token": "DEMO",
+        "oauth_token_secret": "DEMO",
+        "blog": "demoblog.tumblr.com"
+      },
+      "limits": {
+        "per_day": 12,
+        "min_interval_seconds": 0
+      },
+      "engage_with": [
+        "demo_tumblr_alt"
+      ]
+    },
+    {
+      "id": "demo_tumblr_alt",
+      "platform": "tumblr",
+      "label": "DEMO Tumblr (second)",
+      "enabled": true,
+      "credentials": {
+        "consumer_key": "DEMO",
+        "consumer_secret": "DEMO",
+        "oauth_token": "DEMO",
+        "oauth_token_secret": "DEMO",
+        "blog": "demoblog2.tumblr.com"
+      },
+      "limits": {
+        "per_day": 12,
+        "min_interval_seconds": 0
+      },
+      "engage_with": [
+        "demo_tumblr"
+      ]
+    },
+    {
+      "id": "demo_reddit",
+      "platform": "reddit",
+      "label": "DEMO Reddit",
+      "enabled": true,
+      "credentials": {
+        "client_id": "DEMO",
+        "client_secret": "DEMO",
+        "username": "demouser",
+        "password": "DEMO"
+      },
+      "auto_comment": "Source and full details: {link}",
+      "options": {
+        "subreddits": [
+          "test"
+        ],
+        "crosspost_to": []
+      },
+      "limits": {
+        "per_day": 3,
+        "min_interval_seconds": 0
+      }
+    }
+  ]
+}

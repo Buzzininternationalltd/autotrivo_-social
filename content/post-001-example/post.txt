@@ -1,0 +1,14 @@
+title: 7 Free Tools Every Small Business Should Be Using
+link: https://example.com/free-tools
+tags: #smallbusiness #productivity #freetools #marketing
+targets: facebook, threads, x, tumblr, reddit
+subreddits: smallbusiness, entrepreneur
+comment: Full breakdown of all 7 tools with screenshots: {link} {tags}
+---
+Most small businesses pay for software they could get free.
+
+We tested 40+ tools this month and these 7 came out on top - all genuinely
+free, no trial expiry, no credit card. Number 4 saved us about 6 hours a week
+on invoicing alone.
+
+Which free tool could you not run your business without?

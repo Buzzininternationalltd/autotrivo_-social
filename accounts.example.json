@@ -1,0 +1,122 @@
+{
+  "_readme": [
+    "Copy this file to accounts.json and fill in your own values.",
+    "Any value may be written as ${ENV_NAME} to read it from an environment",
+    "variable instead of storing the secret in this file.",
+    "Delete the accounts you do not use - every entry here is optional."
+  ],
+  "accounts": [
+    {
+      "id": "fb_page_main",
+      "platform": "facebook",
+      "label": "My Main Page",
+      "enabled": true,
+      "credentials": {
+        "page_id": "123456789012345",
+        "page_access_token": "${FB_PAGE_TOKEN_MAIN}"
+      },
+      "auto_comment": "Full article here: {link}\n{tags}",
+      "share_to": [
+        "fb_page_second"
+      ],
+      "limits": {
+        "per_day": 10,
+        "min_interval_seconds": 1800
+      },
+      "engage_with": [
+        "fb_page_second"
+      ]
+    },
+    {
+      "id": "fb_page_second",
+      "platform": "facebook",
+      "label": "My Second Page",
+      "enabled": true,
+      "credentials": {
+        "page_id": "234567890123456",
+        "page_access_token": "${FB_PAGE_TOKEN_SECOND}"
+      },
+      "auto_comment": "Read more: {link}",
+      "limits": {
+        "per_day": 8,
+        "min_interval_seconds": 2400
+      },
+      "engage_with": [
+        "fb_page_main"
+      ]
+    },
+    {
+      "id": "threads_main",
+      "platform": "threads",
+      "label": "Threads @mybrand",
+      "enabled": true,
+      "credentials": {
+        "threads_user_id": "9876543210",
+        "access_token": "${THREADS_TOKEN}"
+      },
+      "auto_comment": "{link}",
+      "limits": {
+        "per_day": 15,
+        "min_interval_seconds": 1200
+      }
+    },
+    {
+      "id": "x_main",
+      "platform": "x",
+      "label": "X @mybrand",
+      "enabled": true,
+      "credentials": {
+        "api_key": "${X_API_KEY}",
+        "api_secret": "${X_API_SECRET}",
+        "access_token": "${X_ACCESS_TOKEN}",
+        "access_token_secret": "${X_ACCESS_TOKEN_SECRET}"
+      },
+      "auto_comment": "Full write-up: {link}",
+      "limits": {
+        "per_day": 8,
+        "min_interval_seconds": 2700
+      }
+    },
+    {
+      "id": "tumblr_main",
+      "platform": "tumblr",
+      "label": "Tumblr myblog",
+      "enabled": true,
+      "credentials": {
+        "consumer_key": "${TUMBLR_CONSUMER_KEY}",
+        "consumer_secret": "${TUMBLR_CONSUMER_SECRET}",
+        "oauth_token": "${TUMBLR_OAUTH_TOKEN}",
+        "oauth_token_secret": "${TUMBLR_OAUTH_TOKEN_SECRET}",
+        "blog": "myblog.tumblr.com"
+      },
+      "limits": {
+        "per_day": 12,
+        "min_interval_seconds": 1800
+      }
+    },
+    {
+      "id": "reddit_main",
+      "platform": "reddit",
+      "label": "Reddit u/myaccount",
+      "enabled": true,
+      "credentials": {
+        "client_id": "${REDDIT_CLIENT_ID}",
+        "client_secret": "${REDDIT_CLIENT_SECRET}",
+        "username": "myaccount",
+        "password": "${REDDIT_PASSWORD}",
+        "user_agent": "windows:autotrivo-social:2.0 (by /u/myaccount)"
+      },
+      "auto_comment": "Source and full details: {link}",
+      "options": {
+        "subreddits": [
+          "test"
+        ],
+        "crosspost_to": []
+      },
+      "limits": {
+        "per_day": 3,
+        "min_interval_seconds": 7200
+      }
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+# API posting engine (Facebook / Threads / X / Tumblr / Reddit)
+requests>=2.32.0
+requests-oauthlib>=2.0.0
+praw>=7.8.0
+customtkinter>=5.2.2
+Pillow>=10.4.0
+
+# FB Engine page - drives Chrome profiles through ixBrowser
+selenium>=4.20.0
+opencv-python>=4.10.0
+numpy>=1.26.0
+CTkMessagebox>=2.5

@@ -1,0 +1,10 @@
+title: Behind the scenes of this week's shoot
+link: https://example.com/blog/behind-the-scenes
+tags: #photography #bts #creative
+targets: facebook, threads, tumblr
+comment: Full gallery and the gear list: {link}
+---
+Six hours, three locations, one very patient model.
+
+Drop any image files into this folder and they get posted with this caption.
+One image posts as a photo, several become a carousel or album automatically.

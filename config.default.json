@@ -1,0 +1,26 @@
+{
+  "content_folder": "content",
+  "data_folder": "data",
+  "log_folder": "logs",
+  "interval_min_seconds": 1800,
+  "interval_max_seconds": 5400,
+  "target_gap_seconds": 20,
+  "dry_run": true,
+  "max_posts_per_run": 0,
+  "image_host": {
+    "provider": "none",
+    "base_url": "",
+    "imgur_client_id": ""
+  },
+  "engagement": {
+    "enabled": true,
+    "own_accounts": true,
+    "third_party_auto": false,
+    "actions": [
+      "like",
+      "repost"
+    ],
+    "per_day": 50,
+    "min_interval_seconds": 60
+  }
+}

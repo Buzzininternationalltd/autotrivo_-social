@@ -1,0 +1,25 @@
+# Never commit real credentials
+accounts.json
+accounts.json.bak
+accounts.generated.json
+# Bulk import CSVs hold tokens and passwords in plain text
+accounts.template.csv
+*accounts*.csv
+.env
+
+data/
+logs/
+__pycache__/
+*.pyc
+*.sqlite3
+*.sqlite3-wal
+*.sqlite3-shm
+
+# PyInstaller output - the exe alone is ~87 MB, past what GitHub accepts
+build/
+dist/
+*.exe
+*.spec.bak
+
+# Local session for the AutoTrivo platform login
+data/session.json
